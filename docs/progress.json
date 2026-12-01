@@ -1,0 +1,56 @@
+{
+ "matched": 1236,
+ "total": 1429,
+ "codePct": 65.2,
+ "updated": "2026-12-01",
+ "units": [
+  {
+   "name": "prlib/vram",
+   "f": 0,
+   "t": 15,
+   "pct": 0.0
+  },
+  {
+   "name": "prlib/depthfield",
+   "f": 0,
+   "t": 9,
+   "pct": 0.0
+  },
+  {
+   "name": "prlib/mendererdata",
+   "f": 0,
+   "t": 9,
+   "pct": 0.0
+  },
+  {
+   "name": "prlib/billboard",
+   "f": 0,
+   "t": 5,
+   "pct": 0.0
+  },
+  {
+   "name": "prlib/menderercreate",
+   "f": 0,
+   "t": 5,
+   "pct": 0.0
+  },
+  {
+   "name": "prlib/mendereralpha",
+   "f": 0,
+   "t": 3,
+   "pct": 0.0
+  },
+  {
+   "name": "prlib/shape",
+   "f": 0,
+   "t": 2,
+   "pct": 0.0
+  },
+  {
+   "name": "prlib/cluster",
+   "f": 0,
+   "t": 1,
+   "pct": 0.0
+  }
+ ]
+}

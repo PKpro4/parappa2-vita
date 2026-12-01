@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PaRappa 2 Decomp</title>
+<meta name="description" content="Unofficial fan decompilation of PaRappa the Rapper 2 (PS2) with the long-term goal of a PS Vita port. Click a tower to see status, install steps and the Vita roadmap.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="booting">
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<div id="title">
+  <h1>PaRappa 2 Decomp</h1>
+  <p>Vita effort</p>
+</div>
+
+<button id="skip" type="button">Skip intro</button>
+
+<nav id="dock" aria-label="Sections"></nav>
+
+<div id="labels" aria-hidden="true"></div>
+
+<p id="hint">Drag to look around. Click a tower to open it.</p>
+
+<aside id="panel" role="dialog" aria-modal="false" aria-labelledby="panel-title" hidden>
+  <div class="panel-bar">
+    <div class="panel-nav">
+      <button type="button" id="prev" aria-label="Previous tower">&#8592;</button>
+      <button type="button" id="next" aria-label="Next tower">&#8594;</button>
+    </div>
+    <button type="button" id="close">Close</button>
+  </div>
+  <div class="panel-body">
+    <h2 id="panel-title" tabindex="-1"></h2>
+    <div id="panel-content"></div>
+  </div>
+</aside>
+
+<footer id="legal">
+  Unofficial fan project. Not affiliated with Sony Interactive Entertainment or NanaOn-Sha. No game files are hosted here; you need your own copy of the game.
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
