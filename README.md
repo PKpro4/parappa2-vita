@@ -27,5 +27,10 @@ Frames below are dumps of the emulated GS framebuffer, 640x224.
 
 ![Title scene](docs/screens/title.png)
 ![Stage map](docs/screens/stage_map.png)
+![Logo](docs/screens/logo.png)
+![Hair salon stage](docs/screens/salon_stage.png)
+![Hair salon stage](docs/screens/salon_stage2.png)
+
+The logo and salon-stage frames come from the 32-bit Mac test build of the same game code (software renderer); the title and stage map are from Vita3K.
 
 Unofficial fan project. Game content belongs to its owners; you need your own copy of the game.
