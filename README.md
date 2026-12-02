@@ -19,3 +19,13 @@ status, how to build the decompilation, how it was made, and the Vita roadmap.
 
 Unofficial fan project. Not affiliated with Sony Interactive Entertainment or NanaOn-Sha. No game files or game
 assets are included or hosted; you need your own copy of the game.
+
+## Port status: first pictures (Vita3K emulator)
+
+The PS Vita port boots and renders in the Vita3K emulator (software video path, slow, not yet tested on a real Vita).
+Frames below are dumps of the emulated GS framebuffer, 640x224.
+
+![Title scene](docs/shots/title.png)
+![Stage map](docs/shots/stage_map.png)
+
+Unofficial fan project. Game content belongs to its owners; you need your own copy of the game.
