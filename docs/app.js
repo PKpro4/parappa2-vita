@@ -32,7 +32,7 @@ const INSTALL = `1. Install the VPK with VitaShell (Install from ux0:Homebrew).
 const PERF = [
   { name: 'Menus and map', v: 60, t: '60 fps' },
   { name: 'Title and loading', v: 60, t: '30-60 fps' },
-  { name: 'Gameplay stages', v: 55, t: '25-35 fps' },
+  { name: 'Gameplay stages', v: 95, t: 'mostly 60 fps' },
   { name: 'Intro cutscenes', v: 45, t: '20-30 fps' }
 ];
 
@@ -47,7 +47,7 @@ const SECTIONS = [
         <div class="ring"><svg viewBox="0 0 120 120"><circle class="bg" cx="60" cy="60" r="54" fill="none" stroke-width="3"/><circle class="fg" cx="60" cy="60" r="54" fill="none" stroke-width="3" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg><b data-k="pct">v1.0</b></div>
         <dl>
           <dt>Release</dt><dd>v1.0</dd>
-          <dt>Gameplay</dt><dd>25-35 fps</dd>
+          <dt>Gameplay</dt><dd>mostly 60 fps</dd>
           <dt>Menus</dt><dd>60 fps</dd>
         </dl>
       </div>
@@ -73,7 +73,7 @@ const SECTIONS = [
         <li>Draw state is cached, matrices are cached, objects off screen are skipped.</li>
         <li>Resolution scale 100, 75 or 50 percent in the launcher, with the original 4:3 picture.</li>
       </ul>
-      <p>Frame times depend on the scene. Heavy stages with many characters are the slowest.</p>` },
+      <p>Gameplay holds 60 fps most of the time and sometimes drops to 30 in heavy scenes. The intro cutscenes are slower.</p>` },
 
   { id: 'made', name: 'How it was made', x: -11, z: -12, w: 1.2, h: 5.4,
     html: () => `

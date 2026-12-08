@@ -9,7 +9,7 @@ with the PS2 graphics and sound hardware re-implemented for the Vita.</p>
 <a href="https://github.com/PKpro4/parappa2-vita/releases/latest"><img alt="release" src="https://img.shields.io/badge/release-v1.0-ff7a00"></a>
 <img alt="platform" src="https://img.shields.io/badge/platform-PS%20Vita-003791">
 <img alt="game" src="https://img.shields.io/badge/game-2001%20prototype-8a2be2">
-<img alt="fps" src="https://img.shields.io/badge/gameplay-25--35%20fps-2ea44f">
+<img alt="fps" src="https://img.shields.io/badge/gameplay-mostly%2060%20fps-2ea44f">
 </p>
 
 <p align="center"><a href="https://pkpro4.github.io/parappa2-vita/">Website</a> ·
@@ -21,7 +21,7 @@ with the PS2 graphics and sound hardware re-implemented for the Vita.</p>
 
 | Menus | Gameplay | Intro |
 |---|---|---|
-| 60 fps | 25-35 fps | 20-30 fps |
+| 60 fps | mostly 60 fps, sometimes 30 | 20-30 fps |
 
 ![Real PS2 frame for reference](docs/screens/art/ps2_screenshot.jpg)
 
