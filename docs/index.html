@@ -2,88 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PaRappa the Rapper 2: PS Vita port</title>
-<meta name="description" content="Unofficial native PS Vita port of PaRappa the Rapper 2 (PS2 prototype build). Bring your own game files.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PaRappa 2 for PS Vita</title>
+<meta name="description" content="PaRappa the Rapper 2 running natively on PS Vita. Click a tower for install steps, screenshots and speed.">
+<meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<main>
-<header>
-  <h1>PaRappa the Rapper 2 <span>for PS Vita</span></h1>
-  <p class="tag">An unofficial native port for homebrew-enabled PS Vita. Not an emulator.</p>
-  <a class="btn" href="https://github.com/PKpro4/parappa2-vita/releases/latest">Download the VPK</a>
-</header>
+<body class="booting">
 
-<p class="warn"><strong>Early test build.</strong> Only the <strong>July 12, 2001 prototype</strong> of PaRappa the Rapper 2
-(NTSC-J, <code>SCPS_150.17</code>) works. The retail release is not supported. Expect bugs: some scenes are broken, some
-are black or white, and there are no movies yet. Gameplay runs at about 30-35 fps on a real Vita.</p>
+<canvas id="gl" aria-hidden="true"></canvas>
 
-<h2>Screenshots (real PS Vita)</h2>
-<div class="shots">
-  <img src="screens/title.jpg" alt="Title screen">
-  <img src="screens/stage_map.jpg" alt="Stage map">
-  <img src="screens/lesson1.jpg" alt="Stage 1, lesson 1">
-  <img src="screens/burger_shop.jpg" alt="Stage 1 burger shop">
-  <img src="screens/robot.jpg" alt="Robot scene">
+<div id="title">
+  <h1>PaRappa 2 for PS Vita</h1>
+  <p>v1.0</p>
 </div>
 
-<h2>What you need</h2>
-<ul>
-  <li>A PS Vita with homebrew access (HENkaku / Ensō) and <strong>VitaShell</strong>.</li>
-  <li><strong>libshacccg.suprx</strong> installed at <code>ur0:data/libshacccg.suprx</code> (see the usual “ShaRKBR33D” / libshacccg
-  guides). Without it the game falls back to a very slow software renderer.</li>
-  <li>Your own dump of the PaRappa the Rapper 2 July 12, 2001 prototype disc. No game files are provided here.</li>
-</ul>
+<button id="skip" type="button">Skip intro</button>
 
-<h2>How to install</h2>
-<ol>
-  <li>Download <code>parappa2-vita-v0.2.vpk</code> from the <a href="https://github.com/PKpro4/parappa2-vita/releases/latest">Releases page</a>.</li>
-  <li>Copy the whole contents of your disc dump to <code>ux0:data/parappa2/</code> on the Vita, keeping the folder layout:
-  <code>SCPS_150.17</code>, <code>SYSTEM.CNF</code>, <code>IRX/</code>, <code>DATA/</code>, <code>DATAS/</code>, <code>MDL/</code>,
-  <code>XTR/</code>, <code>SND/</code>, <code>VS/</code>, <code>EXT/</code>.</li>
-  <li>Copy the VPK to the Vita (VitaShell USB or FTP), open it in VitaShell and install it.</li>
-  <li>Start <strong>PaRappa the Rapper 2</strong> from the home screen. Press START to skip the intro.</li>
-</ol>
+<nav id="dock" aria-label="Sections"></nav>
 
-<h2>Launcher and settings</h2>
-<p>Starting the game opens a launcher with <strong>Play</strong>, <strong>Settings</strong> and <strong>Exit</strong>. In Settings, Left/Right
-changes a value, □ resets it, ○ saves and goes back. A preview shows the picture size.</p>
-<table>
-  <tr><th>Setting</th><th>Choices</th><th>Default</th></tr>
-  <tr><td>Resolution</td><td>100% / 75% / 50%: a smaller picture gives more fps and stays sharp</td><td>100%</td></tr>
-  <tr><td>Screen</td><td>4:3 with black bars / stretched 16:9</td><td>4:3</td></tr>
-  <tr><td>3D renderer</td><td>GPU (fast) / CPU / PS2 interpreter</td><td>GPU</td></tr>
-  <tr><td>Texture smoothing</td><td>as the game / smooth 3D / smooth all</td><td>smooth 3D</td></tr>
-  <tr><td>VSync</td><td>adaptive / on / off</td><td>adaptive</td></tr>
-  <tr><td>Confirm button</td><td>✕ in menus / ✕ everywhere / ○ (Japanese)</td><td>✕ in menus</td></tr>
-  <tr><td>VBO, Merge small draws</td><td>experimental speed-ups</td><td>off</td></tr>
-  <tr><td>GL state cache, GL thread</td><td>speed-ups; turn off only if graphics break</td><td>on</td></tr>
-  <tr><td>Launcher at start</td><td>show / skip (hold L at start to open it again)</td><td>show</td></tr>
-</table>
-<p>The settings are plain text files in <code>ux0:data/parappa2/</code>. If the launcher misbehaves, create <code>launcher.txt</code> containing <code>0</code> to skip it.</p>
+<div id="labels" aria-hidden="true"></div>
 
-<h2>Known problems</h2>
-<ul>
-  <li>Some scenes are partly broken, black or white.</li>
-  <li>Only the intro cutscene was checked with real data by the developer.</li>
-  <li>About 30-35 fps in gameplay, 60 fps in 2D screens; loading is slow.</li>
-  <li>Only the 2001 prototype build is supported.</li>
-</ul>
+<p id="hint">Drag to look around. Click a tower to open it.</p>
 
-<h2>If it crashes</h2>
-<p>The game writes <code>ux0:data/parappa2/log.txt</code>. Crash dumps go to <code>ux0:data/*.psp2dmp</code>.
-Please attach both when you report a problem in the <a href="https://github.com/PKpro4/parappa2-vita/issues">Issues</a>.</p>
+<aside id="panel" role="dialog" aria-modal="false" aria-labelledby="panel-title" hidden>
+  <div class="panel-bar">
+    <div class="panel-nav">
+      <button type="button" id="prev" aria-label="Previous tower">&#8592;</button>
+      <button type="button" id="next" aria-label="Next tower">&#8594;</button>
+    </div>
+    <button type="button" id="close">Close</button>
+  </div>
+  <div class="panel-body">
+    <h2 id="panel-title" tabindex="-1"></h2>
+    <div id="panel-content"></div>
+  </div>
+</aside>
 
-<footer>
-  Unofficial fan project. Not affiliated with Sony Interactive Entertainment or NanaOn-Sha.
-  No game files or assets are distributed; you need your own copy of the game.
-  Built on the <a href="https://github.com/parappadev/parappa2">parappadev/parappa2</a> decompilation and
-  <a href="https://github.com/Rinnegatamante/vitaGL">vitaGL</a>.
+<footer id="legal">
+  Unofficial fan project. Not affiliated with Sony Interactive Entertainment or NanaOn-Sha. No game files are hosted here; you need your own copy of the game.
 </footer>
-</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

@@ -1,19 +1,39 @@
-# PaRappa the Rapper 2 for PS Vita
+<p align="center"><img src="docs/screens/art/cover.png" height="260" alt="PaRappa the Rapper 2 cover art"></p>
 
-An unofficial **native** PS Vita port of PaRappa the Rapper 2. It is not an emulator: the game code is compiled
-for the Vita and drawn with vitaGL.
+<h1 align="center">PaRappa the Rapper 2 for PS Vita</h1>
 
-- Website: https://pkpro4.github.io/parappa2-vita/
-- Download: [Releases](https://github.com/PKpro4/parappa2-vita/releases/latest) (`parappa2-vita-v0.2.vpk`)
+<p align="center">A native PS Vita port. Not an emulator: the game's own code, rebuilt from a matching decompilation,
+with the PS2 graphics and sound hardware re-implemented for the Vita.</p>
 
-> **Early test build.** Only the **July 12, 2001 prototype** of PaRappa the Rapper 2 (NTSC-J, `SCPS_150.17`) is
-> supported. The retail release does not work. Some scenes are broken, black or white, and movies are not decoded yet.
-> Gameplay runs at about 30-35 fps on a real Vita, menus at 60.
+<p align="center">
+<a href="https://github.com/PKpro4/parappa2-vita/releases/latest"><img alt="release" src="https://img.shields.io/badge/release-v1.0-ff7a00"></a>
+<img alt="platform" src="https://img.shields.io/badge/platform-PS%20Vita-003791">
+<img alt="game" src="https://img.shields.io/badge/game-2001%20prototype-8a2be2">
+<img alt="fps" src="https://img.shields.io/badge/gameplay-25--35%20fps-2ea44f">
+</p>
 
-![Title screen](docs/screens/title.jpg)
-![Stage map](docs/screens/stage_map.jpg)
-![Stage 1](docs/screens/lesson1.jpg)
-![Burger shop](docs/screens/burger_shop.jpg)
+<p align="center"><a href="https://pkpro4.github.io/parappa2-vita/">Website</a> ·
+<a href="https://github.com/PKpro4/parappa2-vita/releases/latest">Download v1.0</a> ·
+<a href="https://github.com/parappadev/parappa2">Decompilation</a></p>
+
+> **Only the July 12, 2001 prototype** (NTSC-J, `SCPS_150.17`) is supported. Retail discs do not work yet. Some parts
+> are still broken, black or white, and stage cutscene movies are not drawn.
+
+| Menus | Gameplay | Intro |
+|---|---|---|
+| 60 fps | 25-35 fps | 20-30 fps |
+
+![Real PS2 frame for reference](docs/screens/art/ps2_screenshot.jpg)
+
+*Reference: a frame from the PS2 game. PaRappa the Rapper is a trademark of Sony Interactive Entertainment; artwork
+belongs to its owners.*
+
+## How it was made
+
+The game code comes from the [parappadev/parappa2](https://github.com/parappadev/parappa2) matching decompilation. A
+port layer re-implements the PS2 Graphics Synthesizer on vitaGL (with a native 3D path instead of vector-unit
+microcode), the IOP sound modules in a software mixer, and the memory card as a folder. A desktop simulator, a GS
+recorder and a profiler were used to fix bugs before each device test. Much of the porting work was done with Claude.
 
 ## What you need
 
@@ -24,7 +44,7 @@ for the Vita and drawn with vitaGL.
 
 ## How to install
 
-1. Download `parappa2-vita-v0.2.vpk` from the [Releases](https://github.com/PKpro4/parappa2-vita/releases/latest) page.
+1. Download `parappa2-vita-v1.0.vpk` from the [Releases](https://github.com/PKpro4/parappa2-vita/releases/latest) page.
 2. Copy the whole contents of your disc dump to `ux0:data/parappa2/` on the Vita, keeping the folder layout:
    ```
    ux0:data/parappa2/SCPS_150.17
