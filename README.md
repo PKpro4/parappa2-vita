@@ -84,7 +84,7 @@ Same as the PS2 game. In menus **✕ confirms** and **○ goes back** by default
 
 - Some scenes are partly broken, black or white.
 - Only the intro cutscene was checked with real data on the developer's side; the other cutscenes load their data from your disc files.
-- About 30-35 fps in gameplay, 60 fps in 2D screens; loading is slow.
+- Gameplay is mostly 60 fps but sometimes drops to 30; the intro cutscenes are slower.
 - Only the 2001 prototype build is supported.
 
 ## Reporting bugs
