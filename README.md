@@ -4,11 +4,11 @@ An unofficial **native** PS Vita port of PaRappa the Rapper 2. It is not an emul
 for the Vita and drawn with vitaGL.
 
 - Website: https://pkpro4.github.io/parappa2-vita/
-- Download: [Releases](https://github.com/PKpro4/parappa2-vita/releases/latest) (`parappa2-vita-v0.1-prototype.vpk`)
+- Download: [Releases](https://github.com/PKpro4/parappa2-vita/releases/latest) (`parappa2-vita-v0.2.vpk`)
 
 > **Early test build.** Only the **July 12, 2001 prototype** of PaRappa the Rapper 2 (NTSC-J, `SCPS_150.17`) is
 > supported. The retail release does not work. Some scenes are broken, black or white, and movies are not decoded yet.
-> Gameplay runs at about 25 fps on a real Vita.
+> Gameplay runs at about 30-35 fps on a real Vita, menus at 60.
 
 ![Title screen](docs/screens/title.jpg)
 ![Stage map](docs/screens/stage_map.jpg)
@@ -24,7 +24,7 @@ for the Vita and drawn with vitaGL.
 
 ## How to install
 
-1. Download `parappa2-vita-v0.1-prototype.vpk` from the [Releases](https://github.com/PKpro4/parappa2-vita/releases/latest) page.
+1. Download `parappa2-vita-v0.2.vpk` from the [Releases](https://github.com/PKpro4/parappa2-vita/releases/latest) page.
 2. Copy the whole contents of your disc dump to `ux0:data/parappa2/` on the Vita, keeping the folder layout:
    ```
    ux0:data/parappa2/SCPS_150.17
@@ -34,28 +34,37 @@ for the Vita and drawn with vitaGL.
 3. Copy the VPK to the Vita (VitaShell USB or FTP), open it in VitaShell and install it.
 4. Start **PaRappa the Rapper 2** from the home screen. Press START to skip the intro.
 
+## Launcher and settings
+
+Starting the game opens a small launcher with **Play**, **Settings** and **Exit**. In Settings, use Left/Right to change
+a value, □ to reset it, ○ to save and go back. A preview in the corner shows the picture size.
+
+| Setting | Choices | Default |
+|---|---|---|
+| Resolution | 100% / 75% / 50% (smaller picture, more fps, stays sharp) | 100% |
+| Screen | 4:3 with black bars / stretched 16:9 | 4:3 |
+| 3D renderer | GPU (fast) / CPU / PS2 interpreter | GPU |
+| Texture smoothing | as the game / smooth 3D / smooth all | smooth 3D |
+| VSync | adaptive / on / off | adaptive |
+| Confirm button | ✕ in menus / ✕ everywhere / ○ (Japanese layout) | ✕ in menus |
+| Model buffers (VBO), Merge small draws | experimental speed-ups | off |
+| GL state cache, GL thread | speed-ups, turn off only if graphics break | on |
+| Software renderer | very slow, testing only | off |
+| Launcher at start | show / skip (hold L at start to open it again) | show |
+
+The launcher writes plain text files into `ux0:data/parappa2/` (`res.txt`, `aspect.txt`, `native3d.txt`, `filter.txt`,
+`vsync.txt`, `swap_confirm.txt`, `vbo.txt`, `merge.txt`, `glcache.txt`, `threads.txt`, `force_soft.txt`, `launcher.txt`),
+so you can also edit them by hand. If the launcher misbehaves, create `launcher.txt` containing `0` to skip it.
+
 ## Controls
 
-Same as the PS2 game. In menus **✕ confirms** and **○ goes back**. For the original Japanese layout
-(○ confirms), put a file `swap_confirm.txt` containing `0` into `ux0:data/parappa2/`.
-
-## Optional settings
-
-Plain text files in `ux0:data/parappa2/`. No file means the default.
-
-| File | Values | Default |
-|---|---|---|
-| `native3d.txt` | `2` GPU 3D (fast), `1` CPU 3D (slower, try it if models look wrong), `0` old VU1 interpreter | `2` |
-| `vsync.txt` | `0` off, `1` always on, `2` adaptive | `2` |
-| `filter.txt` | `0` as the game asks, `1` smooth 3D textures, `2` smooth everything | `1` |
-| `swap_confirm.txt` | `0` original (○ confirms), `1` ✕ confirms outside stages, `2` swapped everywhere | `1` |
-| `force_soft.txt` | file exists: software renderer (slow, testing only) | off |
+Same as the PS2 game. In menus **✕ confirms** and **○ goes back** by default (change it in Settings).
 
 ## Known problems
 
 - Some scenes are partly broken, black or white.
-- Movies (XTR streams) are not decoded yet.
-- About 25 fps in gameplay, 60 fps in 2D screens; loading is slow.
+- Only the intro cutscene was checked with real data on the developer's side; the other cutscenes load their data from your disc files.
+- About 30-35 fps in gameplay, 60 fps in 2D screens; loading is slow.
 - Only the 2001 prototype build is supported.
 
 ## Reporting bugs

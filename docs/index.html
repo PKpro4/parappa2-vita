@@ -20,7 +20,7 @@
 
 <p class="warn"><strong>Early test build.</strong> Only the <strong>July 12, 2001 prototype</strong> of PaRappa the Rapper 2
 (NTSC-J, <code>SCPS_150.17</code>) works. The retail release is not supported. Expect bugs: some scenes are broken, some
-are black or white, and there are no movies yet. Gameplay runs at about 25 fps on a real Vita.</p>
+are black or white, and there are no movies yet. Gameplay runs at about 30-35 fps on a real Vita.</p>
 
 <h2>Screenshots (real PS Vita)</h2>
 <div class="shots">
@@ -41,7 +41,7 @@ are black or white, and there are no movies yet. Gameplay runs at about 25 fps o
 
 <h2>How to install</h2>
 <ol>
-  <li>Download <code>parappa2-vita-v0.1-prototype.vpk</code> from the <a href="https://github.com/PKpro4/parappa2-vita/releases/latest">Releases page</a>.</li>
+  <li>Download <code>parappa2-vita-v0.2.vpk</code> from the <a href="https://github.com/PKpro4/parappa2-vita/releases/latest">Releases page</a>.</li>
   <li>Copy the whole contents of your disc dump to <code>ux0:data/parappa2/</code> on the Vita, keeping the folder layout:
   <code>SCPS_150.17</code>, <code>SYSTEM.CNF</code>, <code>IRX/</code>, <code>DATA/</code>, <code>DATAS/</code>, <code>MDL/</code>,
   <code>XTR/</code>, <code>SND/</code>, <code>VS/</code>, <code>EXT/</code>.</li>
@@ -49,26 +49,28 @@ are black or white, and there are no movies yet. Gameplay runs at about 25 fps o
   <li>Start <strong>PaRappa the Rapper 2</strong> from the home screen. Press START to skip the intro.</li>
 </ol>
 
-<h2>Controls</h2>
-<p>Same as the PS2 game. In menus <strong>✕ confirms</strong> and <strong>○ goes back</strong> (as on western consoles).
-Put a file <code>swap_confirm.txt</code> containing <code>0</code> in <code>ux0:data/parappa2/</code> for the original Japanese layout.</p>
-
-<h2>Optional settings</h2>
-<p>Plain text files in <code>ux0:data/parappa2/</code>. No file means the default.</p>
+<h2>Launcher and settings</h2>
+<p>Starting the game opens a launcher with <strong>Play</strong>, <strong>Settings</strong> and <strong>Exit</strong>. In Settings, Left/Right
+changes a value, □ resets it, ○ saves and goes back. A preview shows the picture size.</p>
 <table>
-  <tr><th>File</th><th>Values</th><th>Default</th></tr>
-  <tr><td><code>native3d.txt</code></td><td><code>2</code> GPU 3D (fast), <code>1</code> CPU 3D (slower, use it if models look wrong), <code>0</code> old VU1 interpreter</td><td><code>2</code></td></tr>
-  <tr><td><code>vsync.txt</code></td><td><code>0</code> off, <code>1</code> always on, <code>2</code> adaptive</td><td><code>2</code></td></tr>
-  <tr><td><code>filter.txt</code></td><td><code>0</code> as the game asks, <code>1</code> smooth 3D textures, <code>2</code> smooth everything</td><td><code>1</code></td></tr>
-  <tr><td><code>swap_confirm.txt</code></td><td><code>0</code> original (○ confirm), <code>1</code> ✕ confirms outside stages, <code>2</code> swapped everywhere</td><td><code>1</code></td></tr>
-  <tr><td><code>force_soft.txt</code></td><td>file exists: software renderer (slow, for testing)</td><td>off</td></tr>
+  <tr><th>Setting</th><th>Choices</th><th>Default</th></tr>
+  <tr><td>Resolution</td><td>100% / 75% / 50%: a smaller picture gives more fps and stays sharp</td><td>100%</td></tr>
+  <tr><td>Screen</td><td>4:3 with black bars / stretched 16:9</td><td>4:3</td></tr>
+  <tr><td>3D renderer</td><td>GPU (fast) / CPU / PS2 interpreter</td><td>GPU</td></tr>
+  <tr><td>Texture smoothing</td><td>as the game / smooth 3D / smooth all</td><td>smooth 3D</td></tr>
+  <tr><td>VSync</td><td>adaptive / on / off</td><td>adaptive</td></tr>
+  <tr><td>Confirm button</td><td>✕ in menus / ✕ everywhere / ○ (Japanese)</td><td>✕ in menus</td></tr>
+  <tr><td>VBO, Merge small draws</td><td>experimental speed-ups</td><td>off</td></tr>
+  <tr><td>GL state cache, GL thread</td><td>speed-ups; turn off only if graphics break</td><td>on</td></tr>
+  <tr><td>Launcher at start</td><td>show / skip (hold L at start to open it again)</td><td>show</td></tr>
 </table>
+<p>The settings are plain text files in <code>ux0:data/parappa2/</code>. If the launcher misbehaves, create <code>launcher.txt</code> containing <code>0</code> to skip it.</p>
 
 <h2>Known problems</h2>
 <ul>
   <li>Some scenes are partly broken, black or white.</li>
-  <li>Movies (XTR streams) are not decoded yet.</li>
-  <li>About 25 fps in gameplay, 60 fps in 2D screens; loading is slow.</li>
+  <li>Only the intro cutscene was checked with real data by the developer.</li>
+  <li>About 30-35 fps in gameplay, 60 fps in 2D screens; loading is slow.</li>
   <li>Only the 2001 prototype build is supported.</li>
 </ul>
 
