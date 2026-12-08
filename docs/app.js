@@ -60,7 +60,7 @@ const SECTIONS = [
   { id: 'shots', name: 'Screenshots', x: -6.2, z: -4, w: 1.3, h: 6.6,
     html: () => `
       <p class="lede">Real frames from the port running the prototype.</p>
-      <div class="shots">${SHOT('title','Title screen')}${SHOT('intro','Intro cutscene')}${SHOT('map','Stage map')}${SHOT('hook','Stage 1 intro')}${SHOT('stage1_play','Stage 1, Beard Burger')}${SHOT('stage1_play2','Stage 1, rhythm game')}${SHOT('stageN_play','Another stage')}${SHOT('score','Rating screen')}${SHOT('load','Memory card screen')}${SHOT('loading','Loading')}</div>` },
+      <div class="shots">${SHOT('title','Title screen')}${SHOT('intro','Intro cutscene')}${SHOT('map','Stage map')}${SHOT('hook','The monster from the intro')}${SHOT('stage1_play','Stage 1 with Chop Chop Master Onion')}${SHOT('stage1_play2','Stage 1 lesson')}</div>` },
 
   { id: 'perf', name: 'Speed', x: 6, z: -4.5, w: 1.3, h: 7.6,
     html: () => `

@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/screens/art/cover.png" height="260" alt="PaRappa the Rapper 2 cover art"></p>
+<p align="center"><img src="docs/screens/new/banner.jpg" alt="PaRappa the Rapper 2 on PS Vita"></p>
 
 <h1 align="center">PaRappa the Rapper 2 for PS Vita</h1>
 
@@ -23,10 +23,19 @@ with the PS2 graphics and sound hardware re-implemented for the Vita.</p>
 |---|---|---|
 | 60 fps | mostly 60 fps, sometimes 30 | 20-30 fps |
 
-![Real PS2 frame for reference](docs/screens/art/ps2_screenshot.jpg)
+## Screenshots
 
-*Reference: a frame from the PS2 game. PaRappa the Rapper is a trademark of Sony Interactive Entertainment; artwork
-belongs to its owners.*
+Frames from the port running the prototype (rendered at 4:3, no overlay).
+
+| | |
+|---|---|
+| ![Title](docs/screens/new/title.jpg) | ![Intro](docs/screens/new/intro.jpg) |
+| ![Stage map](docs/screens/new/map.jpg) | ![Stage 1 with Chop Chop Master Onion](docs/screens/new/stage1_play.jpg) |
+
+<p align="center"><img src="docs/screens/art/cover.png" height="200" alt="PaRappa the Rapper 2 cover art"></p>
+
+*PaRappa the Rapper is a trademark of Sony Interactive Entertainment; the cover art and game artwork belong to their
+owners.*
 
 ## How it was made
 
