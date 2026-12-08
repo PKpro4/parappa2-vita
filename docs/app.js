@@ -31,7 +31,7 @@ const INSTALL = `1. Install the VPK with VitaShell (Install from ux0:Homebrew).
 
 const PERF = [
   { name: 'Menus and map', v: 60, t: '60 fps' },
-  { name: 'Title and loading', v: 60, t: '30-60 fps' },
+  { name: 'Loading screens', v: 90, t: 'fast' },
   { name: 'Gameplay stages', v: 95, t: 'mostly 60 fps' },
   { name: 'Intro cutscenes', v: 45, t: '20-30 fps' }
 ];
